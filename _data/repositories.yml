@@ -3,6 +3,12 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
-  - mkomod/vi-per
-  - mkomod/gsvb
-  - mkomod/survival.svb
+  - name: mkomod/vi-per
+    language: Python
+    description: Variational inference for Gaussian process logistic regression, accompanying the ICML 2024 paper.
+  - name: mkomod/gsvb
+    language: R, C++
+    description: Group sparse variational Bayes for high-dimensional regression.
+  - name: mkomod/survival.svb
+    language: R, C++
+    description: Scalable Bayesian variable selection for high-dimensional survival data.

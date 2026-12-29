@@ -7,11 +7,26 @@
     author = {Komodromos, Michael and Evangelou, Marina and Filippi, Sarah},
     booktitle={Forty-first International Conference on Machine Learning (ICML)},
     year={2024},
+    volume={235},
+    pages={25087--25104},
+    arxiv={2406.00713},
+    html={https://proceedings.mlr.press/v235/komodromos24a.html},
+    code={https://github.com/mkomod/vi-per},
     preview={viper.png},
     pdf={viper.pdf},
-    abstract={A novel variational Bayes algorithm for binary classification models is developed. The algorithm improves upon existing methods by providing a more accurate approximation to the posterior distribution. In real terms, this leads to improved classifcation accuracy and improved uncertainty quantification.}
+    abstract={A novel variational Bayes algorithm for binary classification models is developed. The algorithm improves upon existing methods by providing a more accurate approximation to the posterior distribution. In real terms, this leads to improved classification accuracy and improved uncertainty quantification.}
 }
 
+
+@phdthesis{thesis,
+    title={Variational {B}ayes for High-Dimensional Linear Models},
+    author={Komodromos, Michael},
+    school={Imperial College London},
+    year={2025},
+    doi={10.25560/122264},
+    html={https://doi.org/10.25560/122264},
+    abstract={This thesis introduces scalable methodologies tailored to a variety of linear models commonly used in practice. Specifically, we turn to variational inference (VI), an inferential framework that relies on optimization rather than sampling to perform posterior inference. Throughout, we demonstrate how VI can be used to construct scalable methods for logistic regression and Gaussian process classification, sparse survival analysis with censored data, group sparse linear models, and high-dimensional additive models.}
+}
 
 @article{proj2,
     title={Group spike-and-slab variational {B}ayes}, 
@@ -21,10 +36,14 @@
     eprint={2309.10378},
     archivePrefix={arXiv},
     url = {https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Group-Spike-and-Slab-Variational-Bayes/10.1214/25-BA1542.full},
+    doi={10.1214/25-BA1542},
+    arxiv={2309.10378},
+    html={https://doi.org/10.1214/25-BA1542},
+    code={https://github.com/mkomod/gsvb},
     preview={gsvb.png},
     pdf={gsvb.pdf},
     slides={gsvb_slides.pdf},
-    abstract={We introduce a novel variational Bayes algorithm for high-dimensional GLMs where a group strcutre is present. Our algorithm is orders of magnidute faster than existing Bayesian methods (typically 200 - 300 times faster), and provides an accurate posterior approximation. Usecases include gene expression data and other high-dimensional non-parametric models.}
+    abstract={We introduce a novel variational Bayes algorithm for high-dimensional GLMs where a group structure is present. Our algorithm is orders of magnitude faster than existing Bayesian methods (typically 200 - 300 times faster), and provides an accurate posterior approximation. Use cases include gene expression data and other high-dimensional non-parametric models.}
 }
 
 @article{10.1093/bioinformatics/btac416,
@@ -32,9 +51,16 @@
     title = "{Variational Bayes for high-dimensional proportional hazards models with applications within gene expression}",
     journal = {Bioinformatics},
     year = {2022},
+    volume={38},
+    number={16},
+    pages={3918--3926},
+    doi={10.1093/bioinformatics/btac416},
+    arxiv={2112.10270},
+    html={https://doi.org/10.1093/bioinformatics/btac416},
+    code={https://github.com/mkomod/survival.svb},
     preview={surv_svb.png},
     pdf={ssvb.pdf},
     slides={ssvb_slides.pdf},
-    abstract={We extend spike-and-slab priors to proportional hazards models, through a novel variational Bayes algorithm we provide fast and accurate approximations to the posterior distribution (often 200-300 times faster than MCMC methods). Usecaes include survival analysis using radionmic, genomic and transcriptomic data.}
+    abstract={We extend spike-and-slab priors to proportional hazards models, through a novel variational Bayes algorithm we provide fast and accurate approximations to the posterior distribution (often 200-300 times faster than MCMC methods). Use cases include survival analysis using radiomic, genomic and transcriptomic data.}
 }
 
